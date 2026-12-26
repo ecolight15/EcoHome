@@ -1,0 +1,2 @@
+# EcoHome
+Minecraft home plugin
