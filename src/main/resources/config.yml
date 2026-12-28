@@ -1,0 +1,14 @@
+database:
+  # sqlite または mysql
+  type: sqlite
+  # SQLiteファイル。相対パスはplugins/EcoHomeからの相対パスです。
+  file: homes.db
+  # MySQL使用時のみ。データベースは事前に作成してください。
+  name: ecohome
+  server: localhost:3306
+  user: minecraft
+  pass: ''
+limits:
+  # 権限が設定されていない場合の上限（0は保存不可）
+  total: 1
+  per-world: 1

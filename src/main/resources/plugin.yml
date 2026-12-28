@@ -1,0 +1,61 @@
+name: EcoHome
+main: jp.minecraftuser.ecohome.EcoHome
+version: ${project.version}
+api-version: '1.20'
+depend: [EcoFramework]
+softdepend: [EcoMQTTServerLog]
+commands:
+  sethome:
+    description: 現在位置を自分のホームに保存します
+    usage: /sethome [設定名]
+    permission: ecohome.sethome
+  home:
+    description: 自分のホームにテレポートします
+    usage: /home [設定名]
+    permission: ecohome.home
+  delhome:
+    description: 自分のホーム設定を削除します
+    usage: /delhome [設定名]
+    permission: ecohome.delhome
+  infohome:
+    description: 自分のホームを表示します
+    usage: /infohome [設定名]
+    permission: ecohome.infohome
+  setplhome:
+    description: 実行者の現在位置を対象プレイヤーのホームに保存します
+    usage: /setplhome <Player名> [設定名]
+    permission: ecohome.setplhome
+  plhome:
+    description: 対象プレイヤーのホームにテレポートします
+    usage: /plhome <Player名> [設定名]
+    permission: ecohome.plhome
+  delplhome:
+    description: 対象プレイヤーのホーム設定を削除します
+    usage: /delplhome <Player名> [設定名]
+    permission: ecohome.delplhome
+  infoplhome:
+    description: 対象プレイヤーのホームを表示します
+    usage: /infoplhome <Player名> [設定名]
+    permission: ecohome.infoplhome
+permissions:
+  ecohome.sethome: {default: true}
+  ecohome.home: {default: true}
+  ecohome.delhome: {default: true}
+  ecohome.infohome: {default: true}
+  ecohome.setplhome: {default: op}
+  ecohome.plhome: {default: op}
+  ecohome.delplhome: {default: op}
+  ecohome.infoplhome: {default: op}
+  # 上限ノードは数値ごとに宣言する。付与しない限り上限値には影響しない。
+  ecohome.limit.total.1: {description: 全ワールド合計ホーム上限を1件にする, default: false}
+  ecohome.limit.total.2: {description: 全ワールド合計ホーム上限を2件にする, default: false}
+  ecohome.limit.total.3: {description: 全ワールド合計ホーム上限を3件にする, default: false}
+  ecohome.limit.total.5: {description: 全ワールド合計ホーム上限を5件にする, default: false}
+  ecohome.limit.total.10: {description: 全ワールド合計ホーム上限を10件にする, default: false}
+  ecohome.limit.total.20: {description: 全ワールド合計ホーム上限を20件にする, default: false}
+  ecohome.limit.world.1: {description: 各ワールドのホーム上限を1件にする, default: false}
+  ecohome.limit.world.2: {description: 各ワールドのホーム上限を2件にする, default: false}
+  ecohome.limit.world.3: {description: 各ワールドのホーム上限を3件にする, default: false}
+  ecohome.limit.world.5: {description: 各ワールドのホーム上限を5件にする, default: false}
+  ecohome.limit.world.10: {description: 各ワールドのホーム上限を10件にする, default: false}
+  ecohome.limit.world.20: {description: 各ワールドのホーム上限を20件にする, default: false}
